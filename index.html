@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="main.css">
     <link rel="icon" href="img/flowers.png" type="image/x-icon">
-    <title>flowers</title>
+    <title>Buat si cantik.</title>
 </head>
 <body class="container">
     <div class="night"></div>
@@ -319,13 +319,18 @@
 <script>
 const bgm = document.getElementById("bgm");
 
-// coba play langsung
-bgm.volume = 0.4;
-bgm.play().catch(() => {
-  // kalau diblokir browser, play saat user sentuh layar
+// paksa autoplay dulu dalam kondisi muted
+bgm.play().then(()=>{
+  // kalau berhasil autoplay → nyalakan suara pelan
+  bgm.muted = false;
+  bgm.volume = 0.4;
+}).catch(()=>{
+  // fallback kalau browser masih blokir → play saat user tap layar
   document.addEventListener("click", () => {
+    bgm.muted = false;
+    bgm.volume = 0.4;
     bgm.play();
-  }, { once: true });
+  }, { once:true });
 });
 </script>
   </body>
