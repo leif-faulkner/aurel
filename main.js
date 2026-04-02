@@ -12,7 +12,7 @@ setTimeout(() => {
   const text =
 `My dear Uyel,
 
-This door closing doesn't mean your story ends here. Don't forget to take a little rest, breathe, then keep going again. Your effort will find the right place someday, keep studying and keep believing sayang.`;
+Idk why but lately i keep catching myself smiling at my phone like an idiot because of you wkwkwk. I just wanna say thank you for existing in my life. For your random stories, your moods, your little habits. You make my days feel lighter, even when we don’t talk much, just knowing you’re there is enough to calm my brain. I’m really lucky to have you, uyel. Please remember, this door closing doesn't mean your story ends here. Don't forget to take a little rest, breathe, then keep going again. Your effort will find the right place someday, keep studying and keep believing sayang.`;
 
   let i = 0;
   const speed = 45;
